@@ -1,3 +1,8 @@
-<?php
+<?php get_header(); ?>
 
-echo "<h1>From page-home-page.php </h1>";
+
+
+<h1>My Title</h1>
+
+
+<?php get_footer(); ?>
